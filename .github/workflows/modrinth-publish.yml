@@ -21,7 +21,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
       
       - name: Download release asset
         run: |
@@ -174,7 +174,7 @@ jobs:
           name: ${{ github.event.release.name }}
           files: '["${{ env.MODRINTH_SLUG }}-${{ github.event.release.tag_name }}.jar", "Better-Ghast-Harness-RP-${{ github.event.release.tag_name }}.zip"]'
           primary-file: "${{ env.MODRINTH_SLUG }}-${{ github.event.release.tag_name }}.jar"
-          version: ${{ steps.version.outputs.number }}+mod
+          version: ${{ steps.version.outputs.number }}
           changelog: |
             ${{ github.event.release.body }}
             
