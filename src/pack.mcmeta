@@ -17,10 +17,10 @@
 		"pack_format": 80,
 		"supported_formats": [
 			80,
-			107
+			121
 		],
 		"min_format": 80,
-		"max_format": 107
+		"max_format": 121
 	},
 	"overlays": {
     	"entries": [
@@ -28,6 +28,11 @@
         		"directory": "overlay_107",
 				"min_format": 107,
                 "max_format": 107
+      		},
+      		{
+        		"directory": "overlay_121",
+        		"min_format": 121,
+        		"max_format": 121
       		}
     	]
   	}

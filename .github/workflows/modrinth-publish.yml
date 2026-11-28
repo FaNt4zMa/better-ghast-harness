@@ -21,7 +21,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       
       - name: Download release asset
         run: |
@@ -61,6 +61,7 @@ jobs:
             1.21.11
             26.1.x
             26.2
+            26.3
 
       - name: Bundle datapack as mod
         run: |
@@ -192,6 +193,7 @@ jobs:
             1.21.11
             26.1.x
             26.2
+            26.3
           dependencies: |-
             [{
                 "project_id": "P7dR8mSH",
