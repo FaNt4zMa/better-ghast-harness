@@ -62,6 +62,7 @@ jobs:
             26.1.x
             26.2
             26.3
+            26.4.x
 
       - name: Bundle datapack as mod
         run: |
@@ -194,6 +195,7 @@ jobs:
             26.1.x
             26.2
             26.3
+            26.4.x
           dependencies: |-
             [{
                 "project_id": "P7dR8mSH",
